@@ -1,16 +1,26 @@
-## Hi there 👋
+Hi, I'm 👋
 
-<!--
-**WasimaAlam/WasimaAlam** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Graduate Data Science student with interests in turning data into insights through machine learning, statistics, and analytics. I enjoy working on real‑world problems, building reproducible workflows, and continuously learning new tools.
 
-Here are some ideas to get you started:
+🎓 About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🎓 Graduate student in Data Science
+
+📊 Interested in machine learning, statistical modeling, and data analysis
+
+🧠 Curious about how data can drive better decisions
+
+🌱 Currently learning and experimenting with new models and techniques
+
+🛠️ Skills & Tools
+
+Languages: Python, R, SQL
+
+ML / AI: Regression, classification, clustering, model evaluation
+
+
+
+
+🧪 Course projects and research work
+
+🧹 Data cleaning and feature engineering pipelines
